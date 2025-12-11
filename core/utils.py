@@ -28,7 +28,7 @@ def checing_subnet_mask_address(subnet_mask:str) -> bool:
     else:
         return True 
 
-def check_ip_and_subnet_mask() -> tuple:
+def check_while_ip_and_subnet_mask_is_correct() -> tuple:
     ip_input = input("please enter ip address: ") 
     while not checing_ip_address(ip_input):
         ip_input = input("please enter ip address: ") 
